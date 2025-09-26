@@ -61,7 +61,7 @@
 
 ---
 
-### 📊 Apenas algumas estatísticas do GitHub
+### Apenas algumas estatísticas do GitHub
 
 <div align="center">
   <a href="https://github.com/JvLisboa023Dev">
